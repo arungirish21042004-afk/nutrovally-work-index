@@ -128,6 +128,7 @@
     header .logo {
       display: inline-flex;
       align-items: center;
+      gap: 10px;
       text-decoration: none;
     }
 
@@ -137,6 +138,25 @@
       display: block;
       filter: brightness(0) invert(1);
       transition: filter 0.35s ease, height 0.35s ease;
+    }
+
+    header .logo-collab {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 1.02rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #ffffff;
+      line-height: 1;
+      transition: color 0.35s ease;
+    }
+
+    header .logo-x {
+      color: var(--accent-gold);
+      font-weight: 600;
+      font-size: 1.15rem;
+      transition: color 0.35s ease;
     }
 
     header nav {
@@ -168,6 +188,14 @@
     header.scrolled .logo img {
       filter: none;
       height: 34px;
+    }
+
+    header.scrolled .logo-collab {
+      color: var(--text-main);
+    }
+
+    header.scrolled .logo-x {
+      color: var(--accent-green);
     }
 
     header.scrolled nav a {
@@ -923,12 +951,31 @@
       margin-bottom: 12px;
       display: flex;
       justify-content: center;
+      align-items: center;
+      gap: 12px;
     }
 
     .footer-brand img {
       height: 44px;
       width: auto;
       display: block;
+    }
+
+    .footer-brand .logo-collab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 2.2px;
+      color: var(--text-main);
+      line-height: 1;
+    }
+
+    .footer-brand .logo-x {
+      color: var(--accent-green);
+      font-weight: 600;
+      font-size: 1.25rem;
     }
 
     footer a {
@@ -1005,12 +1052,22 @@
         padding: 12px 5vw;
       }
 
+      header .logo {
+        gap: 7px;
+      }
+
       header .logo img {
         height: 28px;
       }
 
       header.scrolled .logo img {
         height: 26px;
+      }
+
+      header .logo-collab {
+        font-size: 0.82rem;
+        letter-spacing: 1.4px;
+        gap: 5px;
       }
 
       header nav {
@@ -1080,8 +1137,9 @@
 
   <!-- HEADER / NAV -->
   <header id="navbar">
-    <a href="#" class="logo" aria-label="NutroVally Work Index">
+    <a href="#" class="logo" aria-label="NutroVally × Arun">
       <img src="media/nutrovally-logo.png" alt="NutroVally">
+      <span class="logo-collab"><span class="logo-x">×</span> ARUN</span>
     </a>
     <nav>
       <a href="#banners">Banners</a>
@@ -1204,6 +1262,7 @@
   <footer id="contact">
     <div class="footer-brand">
       <img src="media/nutrovally-logo.png" alt="NutroVally — Ek Kadam Health Ki Aur">
+      <span class="logo-collab"><span class="logo-x">×</span> ARUN</span>
     </div>
     <p>NutroVally Work Index — Designed &amp; curated by Arun</p>
     <div class="footer-contact">
