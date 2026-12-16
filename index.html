@@ -1117,8 +1117,8 @@
         <div class="showcase-wrapper">
           <img src="media/banners-square/06-all-product.jpg" alt="NutroVally Green Tea Campaign" class="showcase-img" loading="eager" decoding="async">
           <div class="stat-card">
-            <div class="stat-number">43</div>
-            <div class="stat-text">NutroVally creatives across Banners, Packaging &amp; Vector Art</div>
+            <div class="stat-number">100%</div>
+            <div class="stat-text">In-house brand, packaging &amp; campaign design for NutroVally</div>
           </div>
         </div>
       </div>
@@ -1131,17 +1131,14 @@
       <a href="#banners" class="strip-item">
         <span class="strip-num">01</span>
         <span class="strip-title">Banners &amp; Campaigns</span>
-        <span class="strip-count">(22)</span>
       </a>
       <a href="#packaging" class="strip-item">
         <span class="strip-num">02</span>
         <span class="strip-title">Packaging &amp; Mockups</span>
-        <span class="strip-count">(18)</span>
       </a>
       <a href="#vector-art" class="strip-item">
         <span class="strip-num">03</span>
         <span class="strip-title">Vector Art</span>
-        <span class="strip-count">(03)</span>
       </a>
     </div>
   </div>
@@ -1151,7 +1148,7 @@
     <div class="head">
       <div class="head-left">
         <div class="tag"><span class="asterisk">✳</span> 01 — Campaign &amp; E-Commerce Creatives</div>
-        <h2>Banners <span class="count-pill">22 Works</span></h2>
+        <h2>Banners</h2>
         <div class="desc">Social campaign creatives, product launch visuals, and wide storefront banners built for NutroVally's wellness range.</div>
       </div>
       <div class="view-toggle" data-target="banners">
@@ -1160,12 +1157,12 @@
       </div>
     </div>
 
-    <div class="sub-track-label">Square Campaign Creatives (12)</div>
+    <div class="sub-track-label">Square Campaign Creatives</div>
     <div class="marquee">
       <div class="marquee-track" id="track-banners-square"></div>
     </div>
 
-    <div class="sub-track-label">Wide Storefront &amp; Marketplace Banners (10)</div>
+    <div class="sub-track-label">Wide Storefront &amp; Marketplace Banners</div>
     <div class="marquee wide-row reverse">
       <div class="marquee-track" id="track-banners-wide"></div>
     </div>
@@ -1176,7 +1173,7 @@
     <div class="head">
       <div class="head-left">
         <div class="tag"><span class="asterisk">✳</span> 02 — Product Packaging &amp; 3D Mockups</div>
-        <h2>Packaging <span class="count-pill">18 Works</span></h2>
+        <h2>Packaging</h2>
         <div class="desc">Retail-ready pouches, jars, canisters, and illustrated box mockups for Shilajit Gold, Sea Buckthorn, Super Seeds, and Oils.</div>
       </div>
       <div class="view-toggle" data-target="packaging">
@@ -1195,7 +1192,7 @@
     <div class="head">
       <div class="head-left">
         <div class="tag"><span class="asterisk">✳</span> 03 — Custom Illustration &amp; Character Work</div>
-        <h2>Vector Art <span class="count-pill">03 Works</span></h2>
+        <h2>Vector Art</h2>
         <div class="desc">Bold flat-vector illustrations with clean linework and vibrant color blocking.</div>
       </div>
     </div>
@@ -1231,7 +1228,6 @@
     <div class="lb-meta">
       <span class="lb-cat" id="lb-cat">Banners</span>
       <span id="lb-title">Design Preview</span>
-      <span class="lb-count" id="lb-count">1 / 1</span>
     </div>
   </div>
 
@@ -1363,7 +1359,6 @@
     const lbImg = document.getElementById('lightbox-img');
     const lbCat = document.getElementById('lb-cat');
     const lbTitle = document.getElementById('lb-title');
-    const lbCount = document.getElementById('lb-count');
     let currentGallery = null;
     let currentIndex = 0;
 
@@ -1375,7 +1370,6 @@
       lbImg.alt = item.title;
       lbCat.textContent = currentGallery;
       lbTitle.textContent = item.title;
-      lbCount.textContent = `${currentIndex + 1} / ${list.length}`;
     }
 
     function openLightbox(galleryKey, index) {
