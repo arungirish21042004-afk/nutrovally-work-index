@@ -374,15 +374,28 @@
       z-index: 10;
     }
 
-    .stat-number {
-      font-size: 2.35rem;
-      font-weight: 800;
+    .stat-badge-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(44, 138, 68, 0.12);
       color: var(--accent-green);
-      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .stat-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 2px;
+      line-height: 1.2;
     }
 
     .stat-text {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       line-height: 1.38;
       color: var(--text-muted);
       font-weight: 600;
@@ -1175,8 +1188,13 @@
         <div class="showcase-wrapper">
           <img src="media/banners-square/06-all-product.jpg" alt="NutroVally Green Tea Campaign" class="showcase-img" loading="eager" decoding="async">
           <div class="stat-card">
-            <div class="stat-number">100%</div>
-            <div class="stat-text">In-house brand, packaging &amp; campaign design for NutroVally</div>
+            <div class="stat-badge-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+            </div>
+            <div>
+              <div class="stat-title">Appreciated Works</div>
+              <div class="stat-text">Selected best artworks appreciated at NutroVally</div>
+            </div>
           </div>
         </div>
       </div>
